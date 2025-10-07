@@ -1,0 +1,431 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    background-color: rgb(6, 8, 32);
+    height: 58px;
+}
+
+#navbar {
+    display: flex;
+
+}
+
+#am {
+    font-size: 25px;
+    padding-top: 12px;
+    margin-left: 18px;
+    color: white;
+    cursor: pointer;
+}
+
+#lo {
+    font-size: 20px;
+    color: white;
+    margin-top: 12px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+#input {
+
+    margin-left: 20px;
+    display: flex;
+    height: 40px;
+    width: 480px;
+
+
+}
+
+
+#input select {
+    height: 40px;
+    width: 40px;
+    background-color: rgb(201, 200, 196);
+    border-radius: 2px;
+    border: 1px solid black;
+    cursor: pointer;
+
+
+}
+
+#input input {
+
+    height: 40px;
+    width: 400px;
+    border-radius: 2px;
+    border: 1px solid black;
+
+}
+
+#input button {
+    height: 40px;
+    width: 40px;
+    background-color: rgb(247, 219, 34);
+    border-radius: 2px;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+
+#or {
+    font-size: 20px;
+    font-weight: 900;
+    color: white;
+    margin-top: 12px;
+    margin-left: 30px;
+    cursor: pointer;
+
+}
+
+#shop {
+    font-size: 20px;
+    color: white;
+    margin-top: 12px;
+    margin-left: 20px;
+    cursor: pointer;
+
+}
+
+.nav:hover {
+    border-radius: 4px;
+    border: 1px solid white;
+}
+
+#input:hover {
+    border: 1px solid rgb(247, 219, 34);
+}
+
+#pannal {
+    margin-top: 8px;
+    height: 30px;
+    background-color: rgb(38, 43, 56);
+    color: white;
+    cursor: pointer;
+    display: flex;
+    padding-top: 8px;
+
+}
+
+#all {
+    font-size: 18px;
+}
+
+.alls {
+    margin-left: 17px;
+    height: 22px;
+}
+
+#prim {
+    background-color: rgb(38, 43, 56);
+    border: none;
+    color: white;
+}
+
+.alls:hover {
+    border-radius: 2px;
+    border: 1px solid white;
+}
+
+#back {
+    background-image: url(back.png);
+    height: 800px;
+    background-size: cover;
+    margin-top: 25px;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: self-end;
+
+
+}
+
+#friz {
+    height: 400px;
+    width: 300px;
+    background-color: white;
+    margin-bottom: 50px;
+    margin-left: 20px;
+    margin-right: 10px;
+    font-size: 25px;
+}
+
+.friz img {
+    padding-left: 10px;
+    padding-top: 10px;
+    height: 100px;
+    width: 120px;
+    background-size: cover;
+    cursor: pointer;
+}
+
+.last {
+    height: 10px;
+    width: 70px;
+    color: rgb(120, 137, 247);
+    margin-top: 40px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#sign {
+    height: 400px;
+    width: 300px;
+    background-color: white;
+    margin-bottom: 50px;
+    margin-right: 10px;
+
+}
+
+#sign1 {
+    padding-top: 20px;
+    padding-left: 20px;
+    font-weight: 900;
+    width: 200px;
+    font-size: 20px;
+}
+
+#sign_btn {
+    margin-top: 14px;
+    margin-left: 10px;
+    height: 30px;
+    width: 270px;
+    background-color: yellow;
+    border-radius: 20px;
+    border: 1px yellow solid;
+    cursor: pointer;
+
+}
+
+#sign img {
+    height: 150px;
+    width: 150px;
+    padding-top: 60px;
+    padding-left: 70px;
+    cursor: pointer;
+}
+
+#rs {
+    display: flex;
+}
+
+#off {
+    color: red;
+}
+
+#box {
+    margin-top: 12px;
+    height: 10px;
+    background-color: rgb(209, 194, 175);
+}
+
+.rs {
+    cursor: pointer;
+    padding-top: 5px;
+    font-size: 18px;
+    display: flex;
+}
+
+#mid {
+
+    height: 200px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+    text-align: center;
+
+}
+
+#mid_all {
+    margin-top: 70px;
+}
+
+#naam {
+    font-size: 29px;
+    font-weight: 900;
+    font-style: inherit;
+}
+
+#mid_all button {
+    width: 250px;
+    height: 30px;
+    background-color: yellow;
+    border-radius: 22px;
+    border: 1px yellow solid;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#un {
+    font-size: 14px;
+    font-style: initial;
+}
+
+#mid2 {
+    margin-top: 20px;
+    height: 50px;
+    background-color: rgb(59, 58, 84);
+    text-align: center;
+}
+
+#mid2_ba {
+    padding-top: 15px;
+    color: white;
+    cursor: pointer;
+}
+
+#footer {
+    height: 350px;
+    background-color: rgb(38, 43, 56);
+    display: flex;
+    text-align: center;
+    padding-top: 30px;
+    padding-left: 50px;
+    text-align: left;
+}
+
+.divs {
+    padding-left: 100px;
+    padding-top: 20px;
+
+}
+
+.main {
+    color: white;
+    font-weight: 900;
+    font-size: 18px;
+    font-style: inherit;
+}
+
+#all_links {
+    padding-top: 16px;
+}
+
+.links a {
+    text-decoration: none;
+    color: rgb(215, 213, 213);
+
+}
+
+.links {
+    padding-top: 10px;
+
+}
+
+.links:hover a {
+    text-decoration: underline;
+
+}
+
+#footer2 {
+    height: 120px;
+    background-color: rgb(38, 43, 56);
+    border-radius: 5px;
+    border: 1px solid white;
+}
+
+#all_footer {
+    display: flex;
+    padding-top: 40px;
+    padding-left: 440px;
+}
+
+#btn5 {
+    display: flex;
+    padding-left: 88px;
+
+}
+
+#btn5 div {
+    padding-left: 10px;
+}
+
+#btn5 div button {
+    height: 30px;
+    width: 88px;
+    background-color: rgb(38, 43, 56);
+    color: rgb(215, 213, 213);
+    cursor: pointer;
+    border-radius: 2px;
+    border: 1px solid white;
+}
+
+#logo {
+    color: white;
+    font-weight: 900;
+    font-size: 22px;
+    cursor: pointer;
+    text-decoration: underline orange;
+}
+
+#footer3 {
+    height: 280px;
+    background-color: rgb(6, 8, 32);
+}
+
+#footer3_1 {
+    display: flex;
+
+
+}
+
+.footer3_1 {
+    width: 120px;
+    padding-left: 100px;
+    padding-top: 28px;
+
+}
+
+.head1 {
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+
+}
+
+.foot1 {
+    color: rgb(169, 169, 169);
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.footer3_2 {
+    display: flex;
+}
+
+.footer3_1:hover {
+
+    text-decoration: underline white;
+    cursor: pointer;
+}
+
+#last01 {
+    justify-content: center;
+    display: flex;
+    padding-top: 40px;
+    color: white;
+    font-size: 15px;
+
+
+}
+
+#last2 {
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+}
+
+.last1{
+    padding-left: 20px;
+}
+
+.last1:hover{
+    text-decoration: underline white;
+    cursor: pointer;
+
+}
+
+/* thank you */
